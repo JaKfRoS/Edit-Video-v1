@@ -4,3 +4,6 @@ __pycache__/
 work/
 ekspor/
 work_mentah1/*.wav
+work_vo/*.mp3
+work_vo/*_parts/
+work_vo/*.words.json
