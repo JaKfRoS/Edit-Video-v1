@@ -7,3 +7,7 @@ work_mentah1/*.wav
 work_vo/*.mp3
 work_vo/*_parts/
 work_vo/*.words.json
+work_vo/*.mp4
+work_vo/clips/
+work_vo/t/
+work_vo/*.jpg
